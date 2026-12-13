@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/formFragment">
+
+    <fragment android:id="@+id/formFragment"
+        android:name="com.example.homework7.FormFragment" android:label="Form" />
+    <fragment android:id="@+id/secondFragment"
+        android:name="com.example.homework7.SecondFragment" android:label="Second" />
+    <fragment android:id="@+id/thirdFragment"
+        android:name="com.example.homework7.ThirdFragment" android:label="About" />
+</navigation>

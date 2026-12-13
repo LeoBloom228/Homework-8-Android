@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/formFragment"
+        android:icon="@android:drawable/ic_menu_edit" android:title="Form" />
+    <item android:id="@+id/secondFragment"
+        android:icon="@android:drawable/ic_menu_gallery" android:title="Second" />
+    <item android:id="@+id/thirdFragment"
+        android:icon="@android:drawable/ic_menu_info_details" android:title="About" />
+</menu>
